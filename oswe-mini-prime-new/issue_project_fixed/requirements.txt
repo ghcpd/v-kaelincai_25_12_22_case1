@@ -1,0 +1,2 @@
+# Python requirements
+# This project uses the Python standard library only; no external packages required.
